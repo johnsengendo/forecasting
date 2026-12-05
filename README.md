@@ -1,4 +1,4 @@
-# Compress, Federate, Personalize
+# Compress-Federate-Personalize
 
 **Communication-efficient federated traffic forecasting on real LTE base-station measurements**
 
