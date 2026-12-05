@@ -168,8 +168,7 @@ fl-traffic-forecasting/
 ├── README.md                     # this file
 ├── requirements.txt              # python packages
 ├── fl_traffic_forecasting.py     # the whole pipeline: data, training, results, plots
-└── results/
-    └── reference/                # our results from the full run
+└── results/ # our results from the full run
 ```
 
 Put the three files and the `results/` folder in one directory and follow the Quick start.
